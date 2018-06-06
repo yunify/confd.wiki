@@ -24,5 +24,3 @@ Set the confd to the [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.
 ### 4. update the document to new version
 
 https://docs.qingcloud.com/appcenter/docs/app-version-mgmt/images/docker.html
-
-TODO
