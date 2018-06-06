@@ -17,7 +17,7 @@ The QingCloudAppcenter/AppcenterAgent [travis-ci](https://github.com/QingCloudAp
 
 ### 3. update the [yunify/docker-images](https://github.com/yunify/docker-images)
 
-Set the `CONFD_VERSION` to [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the confd's [Dockerfile](https://github.com/yunify/docker-images/blob/master/confd/Dockerfile)
+Set the `CONFD_VERSION` to [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the confd's [Dockerfile](https://github.com/yunify/docker-images/blob/master/confd/Dockerfile) and [env.sh](https://github.com/yunify/docker-images/blob/master/confd/env.sh)
 
 Set the base image to `FROM dockerhub.qingcloud.com/qingcloud/confd:`[v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the jdk's [Dockerfile](https://github.com/yunify/docker-images/blob/master/jdk/Dockerfile)
 
