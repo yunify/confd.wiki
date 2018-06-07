@@ -21,6 +21,16 @@ Set the `CONFD_VERSION` to [v0.13.12](https://github.com/yunify/confd/releases/t
 
 Set the confd to the [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the jdk's [Dockerfile](https://github.com/yunify/docker-images/blob/master/jdk/Dockerfile)/[build.sh](https://github.com/yunify/docker-images/blob/master/jdk/build.sh)/[push.sh](https://github.com/yunify/docker-images/blob/master/jdk/push.sh)
 
+```
+$ docker login -u ??? -p *** dockerhub.qingcloud.com
+$
+$ cd yunify/docker-images/confd
+$ ./build.sh && ./push.sh
+$
+$ cd yunify/docker-images/jdk
+$ ./build.sh && ./push.sh
+```
+
 ### 4. update the document to new version
 
 https://docs.qingcloud.com/appcenter/docs/app-version-mgmt/images/docker.html
