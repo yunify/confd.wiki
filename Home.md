@@ -17,9 +17,9 @@ The QingCloudAppcenter/AppcenterAgent [travis-ci](https://github.com/QingCloudAp
 
 ### 3. update the [yunify/docker-images](https://github.com/yunify/docker-images)
 
-Set the `CONFD_VERSION` to [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the confd's [Dockerfile](https://github.com/yunify/docker-images/blob/master/confd/Dockerfile) and [env.sh](https://github.com/yunify/docker-images/blob/master/confd/env.sh)
+~~Set the `CONFD_VERSION` to [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the confd's [Dockerfile](https://github.com/yunify/docker-images/blob/master/confd/Dockerfile) and [env.sh](https://github.com/yunify/docker-images/blob/master/confd/env.sh)~~
 
-Set the confd to the [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the jdk's [Dockerfile](https://github.com/yunify/docker-images/blob/master/jdk/Dockerfile)/[build.sh](https://github.com/yunify/docker-images/blob/master/jdk/build.sh)/[push.sh](https://github.com/yunify/docker-images/blob/master/jdk/push.sh)
+~~Set the confd to the [v0.13.12](https://github.com/yunify/confd/releases/tag/v0.13.12) in the jdk's [Dockerfile](https://github.com/yunify/docker-images/blob/master/jdk/Dockerfile)/[build.sh](https://github.com/yunify/docker-images/blob/master/jdk/build.sh)/[push.sh](https://github.com/yunify/docker-images/blob/master/jdk/push.sh)~~
 
 ```
 $ docker login -u ??? -p *** dockerhub.qingcloud.com
@@ -34,3 +34,8 @@ $ ./build.sh && ./push.sh
 ### 4. update the document to new version
 
 https://docs.qingcloud.com/appcenter/docs/app-version-mgmt/images/docker.html
+
+### 5. refresh cdn cache
+
+http://appcenter-docs.qingcloud.com/developer-guide/scripts/app-agent-linux-amd64.tar.gz
+http://appcenter-docs.qingcloud.com/developer-guide/scripts/app-agent-windows-386.zip
